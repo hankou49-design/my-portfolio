@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+dist/
+
+# Local Node.js binary
+local-node/
+
+# Large video source (use compressed mp4 instead)
+public/videos/video1.mov
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
